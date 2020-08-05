@@ -1,6 +1,6 @@
 [Home](https://github.com/Azure/Azure-Security-Center/wiki)
 * [Get Started](https://github.com/Azure/Azure-Security-Center/wiki#roll-up-em-sleeves-and-lets-get-started)
   * [Develop](https://github.com/Azure/Azure-Security-Center/wiki#what-to-contribute)
-  *  [Test](https://github.com/Azure/Azure-Security-Center/wiki#about-content-quality)
-  *  [Submit](https://github.com/Azure/Azure-Security-Center/wiki#how-to-contribute)
+  * [Test](https://github.com/Azure/Azure-Security-Center/wiki#about-content-quality)
+  * [Submit](https://github.com/Azure/Azure-Security-Center/wiki#how-to-contribute)
 * [Resources](https://github.com/Azure/Azure-Security-Center/wiki#resources)
