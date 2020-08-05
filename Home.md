@@ -41,7 +41,7 @@ We value your feedback and want to make this community as engaging, as possible.
 | Product specific feature requests | Upvote or post new on [Azure Security Center UserVoice](https://feedback.azure.com/forums/347535-azure-security-center) |
 | Product specific bugs | File an [Azure Security Center support ticket](https://azure.microsoft.com/en-gb/support/options/) |
 | Report content you'd like to see in this repo | File a new GitHub Issue using our [Feature Request Template](https://github.com/Azure/Azure-Security-Center/issues/new?assignees=&labels=&template=feature_request.md&title=) |
-| Report content bugs for content in this repo / contribution bugs | File a new GitHub Issue using our [Bug template](https://github.com/Azure/Azure-Security-Center/issues/new?assignees=&labels=&template=bug_report.md&title=) |
+| Report content bugs for content in this repo / contribution bugs | File a new GitHub Issue using our [Bug template](https://github.com/Azure/Azure-Security-Center/issues/new?assignees=&labels=&template=bug_report.md&title=[Feature%20Request]%20<enter%20your%20request%20title>) |
 
 We can also connect on the following social media channels:
 
