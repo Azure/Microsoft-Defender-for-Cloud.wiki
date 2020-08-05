@@ -21,7 +21,7 @@ We encourage you to contribute any artifact that enhances end-to-end customer ex
 | Workflow automation | Auto-reaction on different trigger types, such as recurrance, security recommendations, or threat alerts | [Create Azure LogicApps](https://docs.microsoft.com/en-gb/azure/logic-apps/quickstart-create-first-logic-app-workflow) <br> [Workflow automation on GitHub](https://github.com/Azure/Azure-Security-Center/tree/master/Workflow%20automation) |
 
 Artifacts in our GitHub repository are meant to be used in any customer's environment. To make them easy to deploy, we ask you to adhere to the following guidelines:
-1. Make sure to include a readme.md that explains what your artifact will do.
+1. Make sure to include a [readme.md](https://github.com/Azure/Azure-Security-Center/wiki/Readme.md-Template) that explains what your artifact will do.
 2. If your artifact is an Azure Resource (e.g. a LogicApp), please provide an ARM template that can be deployed with a click on ![Deploy to Azure button](https://aka.ms/deploytoazurebutton) in the respective project folder (not clickable here!). Make sure to include the button as a clickable link to the deployment in your readme.md. <br>
 **Example link:** https://portal.azure.com/#create/Microsoft.Template/uri/pathToRawGitHubTemplateFile
 3. Please make sure your template is generalized, which means that environment-specific information, such as resource group names, locations, storage account names, or subscription IDs should either be provided by the customer, or dynamically generated during the deployment.
