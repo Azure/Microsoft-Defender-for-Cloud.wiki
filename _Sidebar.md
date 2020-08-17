@@ -3,7 +3,7 @@
   * [Develop](https://github.com/Azure/Azure-Security-Center/wiki#what-to-contribute)
   * [Test](https://github.com/Azure/Azure-Security-Center/wiki#about-content-quality)
   * [Submit](https://github.com/Azure/Azure-Security-Center/wiki#how-to-contribute)
-* [What's new](https://github.com/Azure/Azure-Security-Center/wiki/whatsnew)
+* [What's new](https://github.com/Azure/Azure-Security-Center/wiki/What's-New)
 * [Resources](https://github.com/Azure/Azure-Security-Center/wiki#resources)
 * Templates
   * [Readme Template](https://github.com/Azure/Azure-Security-Center/wiki/Readme.md-Template)
