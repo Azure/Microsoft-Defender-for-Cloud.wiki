@@ -3,4 +3,9 @@
   * [Develop](https://github.com/Azure/Azure-Security-Center/wiki#what-to-contribute)
   * [Test](https://github.com/Azure/Azure-Security-Center/wiki#about-content-quality)
   * [Submit](https://github.com/Azure/Azure-Security-Center/wiki#how-to-contribute)
+* [What's new](https://github.com/Azure/Azure-Security-Center/wiki/whatsnew)
 * [Resources](https://github.com/Azure/Azure-Security-Center/wiki#resources)
+* Templates
+  * [Readme Template](https://github.com/Azure/Azure-Security-Center/wiki/Readme.md-Template)
+  * [Feature Request](https://github.com/Azure/Azure-Security-Center/issues/new?assignees=&labels=&template=feature_request.md&title=%5BFeature%20Request%5D%20%3Center%20your%20request%20title%3E)
+  * [Bug report](https://github.com/Azure/Azure-Security-Center/issues/new?assignees=&labels=&template=bug_report.md&title=)
