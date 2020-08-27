@@ -12,6 +12,7 @@ Please find the latest additions, ordered by date, in the table below.
 
 | Artifact | Description | Author | Date |
 | ------ | ------ | ------ | ------ |
+| [Block brute force attack](https://github.com/Azure/Azure-Security-Center/tree/master/Workflow%20automation/BlockBruteforceAttack) | A _LogicApp Playbook_ which will automatically block attacking IP addresses in a Network Security Group (NSG) rule and send an information email once a brute force attack is detected. | [Safeena Begum](https://github.com/safeenab786) | 08/26/2020 |
 | [Send Secure Score Reduction Alert](https://github.com/Azure/Azure-Security-Center/tree/master/Secure%20Score/Secure%20Score%20Reduction%20Alerts) | A _LogicApp Playbook_ which will send you an alert email, once your Secure Score drops by a configurable percentage. | [Safeena Begum](https://github.com/safeenab786) | 07/31/2020 |
 | [Send-WeeklyComplianceReport](https://github.com/Azure/Azure-Security-Center/tree/master/Workflow%20automation/Send-WeeklyComplianceReport) | A _LogicApp Playbook_ which will send you a weekly compliance status report for all your subscriptions per email. | [Tom Janetscheck](https://github.com/TomJanetscheck) | 07/14/2020 |
 | [Azure Resource Graph - ASC Pricing](https://github.com/Azure/Azure-Security-Center/tree/master/ARG%20queries/Starter%20Kit%20-%20ASC%20Pricing) | _Azure Resource Graph (ARG) queries_ to determine the ASC pricing tier on all subscriptions | [Martina Lang](https://github.com/martinalang) | 07/10/2020 |
