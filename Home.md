@@ -9,7 +9,7 @@
 The Azure Security Center GitHub community provides a forum for community members to join in and submit their own contributions via GitHub Pull Requests, or new contribution ideas as GitHub Issues. These contributions can be based on your idea of the value your contribution provides to enterprises, it can be an artifact derived from our GitHub [open issues](https://github.com/Azure/Azure-Security-Center/issues) list, or even an enhancement to existing contributions. Please refer to the [Get Started](https://github.com/Azure/Azure-Security-enter/wiki#Get-Started) section to start contributing to our community.
 
 ## Support
-All automations within this repository are provided as is, without SLA or official support. However, if you have an issue please fill out a [bug report](https://github.com/Azure/Azure-Security-Center/issues/new?assignees=&labels=&template=bug_report.md&title=) and the community will try to solve your issue.
+All automations within this repository are provided as is, without SLA or official support. However, if you have an issue please fill out a [bug report](https://github.com/Azure/Azure-Security-Center/issues/new?assignees=&labels=&template=bug_report.md&title=) and the community will try to solve it.
 
 ## Make sure to track all changes
 You can be informed about changes by following our GitHub repository. To do so, you simply have to click the **Watch button** in the upper right corner and select what changes you want to be informed about. ![Watch this repo](https://raw.githubusercontent.com/Azure/Azure-Security-Center/master/.github/images/watchRepo.png)
