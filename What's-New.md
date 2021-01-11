@@ -12,6 +12,7 @@ Please find the latest additions, ordered by date, in the table below.
 
 | Artifact | Description | Author | Date |
 | ------ | ------ | ------ | ------ |
+| [KQL samples for Continuous Export of Regulatory Compliance](https://github.com/Azure/Azure-Security-Center/tree/master/Log%20Analytics%20KQL%20queries/Regulatory%20Compliance%20continuous%20export) | This folder contains sample queries for the new Continuous Export of Regulatory Compliance capability. | Or Serok Jeppa | 1/11/2021 |
 | [ASC Labs](https://github.com/Azure/Azure-Security-Center/tree/master/Labs) | Our labs project helps you get ramped up with Azure Security Center and provides hands-on practical experience for product features, capabilities, and scenarios. | [Lior Arviv](https://github.com/liorarviv) | 1/10/2021 |
 | [Custom policy - AppService SCM Exposed to Public Internet](https://github.com/Azure/Azure-Security-Center/tree/master/Security%20Recommendations/Custom%20Policies/AppService%20SCM%20Exposed%20to%20Public%20Internet) | This example policy initiative will inform you about insecure AppService configurations. | [Nathan Swift](https://github.com/swiftsolves-msft) | 12/14/2020 |
 | [ASC Built-in Vulnerability Scanner Unified Dashboard 1.0](https://github.com/Azure/Azure-Security-Center/tree/master/Workbooks/Vulnerability%20Scanner%20Unified%20Dashboard%201.0) | This Workbook provides an unified view on the information collected by the the following recommendations from Azure Security Center. | [Carlos Faria](https://github.com/carlosfar) | 12/10/2020 |
