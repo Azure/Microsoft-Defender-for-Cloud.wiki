@@ -12,6 +12,7 @@ Please find the latest additions, ordered by date, in the table below.
 
 | Artifact | Description | Author | Date |
 | ------ | ------ | ------ | ------ |
+| [Azure Defender for ARC-enabled K8s](https://github.com/Azure/Azure-Security-Center/tree/master/Pricing%20%26%20Settings/Defender%20for%20Kubernetes) | In this section you can find code snippets & setting configurations required for Azure defender for Arc enabled Kubernetes private preview | [Maya Herskovic](https://github.com/mayaherskovic) | 1/11/2021 |
 | [KQL samples for Continuous Export of Regulatory Compliance](https://github.com/Azure/Azure-Security-Center/tree/master/Log%20Analytics%20KQL%20queries/Regulatory%20Compliance%20continuous%20export) | This folder contains sample queries for the new Continuous Export of Regulatory Compliance capability. | Or Serok Jeppa | 1/11/2021 |
 | [ASC Labs](https://github.com/Azure/Azure-Security-Center/tree/master/Labs) | Our labs project helps you get ramped up with Azure Security Center and provides hands-on practical experience for product features, capabilities, and scenarios. | [Lior Arviv](https://github.com/liorarviv) | 1/10/2021 |
 | [Custom policy - AppService SCM Exposed to Public Internet](https://github.com/Azure/Azure-Security-Center/tree/master/Security%20Recommendations/Custom%20Policies/AppService%20SCM%20Exposed%20to%20Public%20Internet) | This example policy initiative will inform you about insecure AppService configurations. | [Nathan Swift](https://github.com/swiftsolves-msft) | 12/14/2020 |
