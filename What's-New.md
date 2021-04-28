@@ -12,6 +12,7 @@ Please find the latest additions, ordered by date, in the table below.
 
 | Artifact | Description | Author | Date |
 | ------ | ------ | ------ | ------ |
+| [Rest API Samples](https://github.com/Azure/Azure-Security-Center/tree/master/REST%20API%20Samples) | This folder contains a Postman collection to test a set of Azure Security Center REST APIs. | [Tom Janetscheck](https://github.com/TomJanetscheck) | 4/28/2021 |
 | [ASC recommendations workbook](https://github.com/Azure/Azure-Security-Center/tree/master/Workbooks/ASC%20Recommendations%20Graph) | This workbook displays Azure Security Center recommendations. | [Holger Wache](https://github.com/HolgerWache) | 4/28/2021 |
 | [Policy Exemption Report](https://github.com/Azure/Azure-Security-Center/tree/master/Powershell%20scripts/Generate%20exemption%20report) | This PowerShell script will generate a detailed Azure Policy exemption report of user disabled policies from Azure Security Benchmark at Subscription Scope. | [Nathan Swift](https://github.com/swiftsolves-msft) | 4/27/2021 |
 | [Storage AV Automation](https://github.com/Azure/Azure-Security-Center/tree/master/Storage%20AV%20Automation) | Antivirus Automation for Azure Storage is an independent system that protects one Azure Blob Container from malware by performing a scan on each uploaded blob. The project consists of an Azure Function Blob Trigger that starts upon blob upload, and a Windows VM that utilizes Windows Defender as a malware scanner. | [Aviv Shitrit](https://github.com/t-ashitrit) | 4/26/2021 |
