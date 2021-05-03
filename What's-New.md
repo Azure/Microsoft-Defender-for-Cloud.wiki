@@ -12,6 +12,7 @@ Please find the latest additions, ordered by date, in the table below.
 
 | Artifact | Description | Author | Date |
 | ------ | ------ | ------ | ------ |
+| [Time Indicators in Azure Resource Graph](https://github.com/Azure/Azure-Security-Center/tree/master/Kusto/Azure%20Resource%20Graph/Time%20Indicators) | This query leverages the new time indicator fields in the SecurityResources ARG table to show resources that recently changed their assessment status code to *unhealthy*. | [Tom Janetscheck](https://github.com/TomJanetscheck) | 5/3/2021 |
 | [Rest API Samples](https://github.com/Azure/Azure-Security-Center/tree/master/REST%20API%20Samples) | This folder contains a Postman collection to test a set of Azure Security Center REST APIs. | [Tom Janetscheck](https://github.com/TomJanetscheck) | 4/28/2021 |
 | [ASC recommendations workbook](https://github.com/Azure/Azure-Security-Center/tree/master/Workbooks/ASC%20Recommendations%20Graph) | This workbook displays Azure Security Center recommendations. | [Holger Wache](https://github.com/HolgerWache) | 4/28/2021 |
 | [Policy Exemption Report](https://github.com/Azure/Azure-Security-Center/tree/master/Powershell%20scripts/Generate%20exemption%20report) | This PowerShell script will generate a detailed Azure Policy exemption report of user disabled policies from Azure Security Benchmark at Subscription Scope. | [Nathan Swift](https://github.com/swiftsolves-msft) | 4/27/2021 |
