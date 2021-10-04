@@ -12,6 +12,7 @@ Please find the latest additions, ordered by date, in the table below.
 
 | Artifact | Description | Author | Date |
 | ------ | ------ | ------ | ------ |
+| [Notify-ASCRecommendationResourceTag](https://github.com/Azure/Azure-Security-Center/tree/main/Workflow%20automation/Notify-ASCRecommendationsResourceTag) | This Logic App for Workflow Automations will notify ASC generated recommendations to Azure Resource TAG Owners including Azure Arc resources. | [João Paulo Ramos](https://github.com/jpr2016git) and [Nathan Swift](https://github.com/swiftsolves-msft) | 10/4/2021 |
 | [Azure Security Benchmark Workbook](https://github.com/Azure/Azure-Security-Center/tree/main/Workbooks/AzureSecurityBenchmark) | This workbook displays the Azure Security Benchmark.  | [TJ Banasik](https://github.com/thbanasi) | 9/30/2021 |
 | [PowerShell - Dismiss all alerts](https://github.com/Azure/Azure-Security-Center/blob/main/Powershell%20scripts/Alerts/DismissAllAlerts.ps1) | This PowerShell script will dismiss Azure Defender alerts based on a filter (default: dismiss all alerts).  | [Or Parnes](https://github.com/orparnes) | 9/30/2021 |
 | [Azure Policy - Enable all Azure Defender plans](https://github.com/Azure/Azure-Security-Center/blob/main/Pricing%20%26%20Settings/Azure%20Policy%20definitions/Azure%20Defender%20Plans/ASC-AzureDefender-for-All.json) | Policy definition to enable all Azure Defender plans on a subscription. | [Nathan Swift](https://github.com/swiftsolves-msft) | 9/27/2021 |
