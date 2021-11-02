@@ -45,7 +45,7 @@ We value your feedback and want to make this community as engaging, as possible.
 | What you are looking for | What you can do/Where you can go |
 | ------------- | ------------- |
 | General product specific Q&A | Join in our [Microsoft Defender for Cloud TechCommunity conversations](https://techcommunity.microsoft.com/t5/azure-security-center/bd-p/AzureSecurityCenter) |
-| Product specific feature requests | Upvote or post new on [Microsoft Defender for Cloud UserVoice](https://feedback.azure.com/forums/347535-azure-security-center) |
+| Product specific feature requests | Upvote or post new on [Microsoft Defender for Cloud UserVoice](https://feedback.azure.com/d365community/forum/0f853254-0425-ec11-b6e6-000d3a4f07b8) |
 | Product specific bugs | File a [Microsoft Defender for Cloud support ticket](https://azure.microsoft.com/en-gb/support/options/) |
 | Report content you'd like to see in this repo | File a new GitHub Issue using our [Feature Request Template](https://github.com/Azure/Azure-Security-Center/issues/new?assignees=&labels=&template=feature_request.md&title=[Feature%20Request]%20<enter%20your%20request%20title>) |
 | Report content bugs for content in this repo / contribution bugs | File a new GitHub Issue using our [Bug template](https://github.com/Azure/Azure-Security-Center/issues/new?assignees=&labels=&template=bug_report.md&title=) |
