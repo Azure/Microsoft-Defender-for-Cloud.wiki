@@ -12,7 +12,6 @@ Please find the latest additions, ordered by date, in the table below.
 
 | Artifact | Description | Author | Date |
 | ------ | ------ | ------ | ------- |
-
 | [Demo Automation Template](https://github.com/Azure/Microsoft-Defender-for-Cloud/tree/main/DemoAutomation) | This template allows you to deploy a simple Windows 2019 Server build version 2803, which includes RCE vulnerabilities out of the box (unless you run an update post install). | [Lara Goldstein](https://github.com/laragoldstein13)| 5/17/2022|
 | [Powershell script - Onboard your subscription to VM Scanners - Private Preview feature](https://github.com/Azure/Microsoft-Defender-for-Cloud/tree/main/Powershell%20scripts/VM%20Scanners) | This powershell script allows you to onboard your subscription to the VM Scanners Private Preview feature. | [Eitan Mechtinger](https://github.com/eitanmechtinger) | 5/17/2022|
 | [Create-ExemptionsByResourceTag](https://github.com/Azure/Microsoft-Defender-for-Cloud/tree/main/Workflow%20automation/Create-ExemptionsByResourceTag) | This automation runs on a scheduled interval to create exemptions from the ASB initiative to exempt resources with a specified tag from Secure Score calculations. | [Lara Goldstein](https://github.com/laragoldstein13)| 5/16/2022|
